@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/nursery_db
+    username: postgres
+    password: password
+
+dev:
+  jwt:
+    secret: "dev-secret-key-for-testing-only!"
